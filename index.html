@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BASE 4 Investment Construction Services Ltd</title>
+<!-- Load Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Set default font to Inter -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+body {
+font-family: 'Inter', sans-serif;
+/* Light Background /
+background-color: #F5F8FA;
+}
+/ Define custom colors based on the Deep Navy Blue (#1E3A8A) and Bright Cyan (#00BFFF) logo /
+/ Primary (Dark): #1E3A8A (Deep Navy) /
+/ Accent (Bright): #00BFFF (Bright Cyan) /
+/ Background (Light): #F5F8FA */
+.bg-primary { background-color: #1E3A8A; }
+.text-primary { color: #1E3A8A; }
+.bg-accent { background-color: #00BFFF; }
+.text-accent { color: #00BFFF; }
+.border-accent { border-color: #00BFFF; }
+.bg-background-light { background-color: #F5F8FA; }
+
+/* FIX: Ensure Logo has high contrast (Changed to Accent color) */
+.text-logo-header { color: #00BFFF; }
+
+/* Style for service icons /
+.service-icon {
+font-size: 2.5rem; / 40px /
+line-height: 1;
+color: #00BFFF; / Accent color for icons */
+flex-shrink: 0;
+margin-top: 0.25rem;
+}
+
+/* FIX: Anchor Hero Image to the bottom for better visibility (prevents clipping workers' heads) */
+.hero-section {
+background-size: cover;
+background-position: center bottom;
+}
+
+</style>
+</head>
+<body class="text-primary">
+
+<!-- Header & Navigation -->
+
+<header class="bg-primary shadow-xl sticky top-0 z-10">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+<!-- Company Name (BASE 4 INVESTMENT CONSTRUCTION SERVICES LTD) - FIX: text-accent for visibility -->
+<h1 class="text-3xl font-extrabold tracking-wider text-accent text-logo-header">
+BASE 4 LTD
+</h1>
+<nav class="hidden md:flex space-x-6">
+<a href="#services" class="text-white hover:text-accent transition duration-300 font-medium">Services</a>
+<a href="#projects" class="text-white hover:text-accent transition duration-300 font-medium">Projects</a>
+<a href="#about" class="text-white hover:text-accent transition duration-300 font-medium">About Us</a>
+<!-- Accent Button -->
+<a href="#contact" class="text-primary bg-accent px-4 py-2 rounded-lg shadow-md hover:opacity-90 transition duration-300 font-semibold">Contact</a>
+</nav>
+<!-- Mobile Menu Button (Hamburger) -->
+<button id="mobile-menu-btn" class="text-white md:hidden focus:outline-none">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+</button>
+</div>
+<!-- Mobile Menu Dropdown -->
+<div id="mobile-menu" class="hidden md:hidden bg-primary bg-opacity-90">
+<a href="#services" class="block py-2 px-4 text-white hover:bg-primary hover:text-accent transition duration-300">Services</a>
+<a href="#projects" class="block py-2 px-4 text-white hover:bg-primary hover:text-accent transition duration-300">Projects</a>
+<a href="#about" class="block py-2 px-4 text-white hover:bg-primary hover:text-accent transition duration-300">About Us</a>
+<a href="#contact" class="block py-2 px-4 text-primary bg-accent hover:opacity-90 text-center font-semibold">Contact Us</a>
+</div>
+</header>
+
+<!-- Hero Section (Front Page Image) -->
+
+<section class="bg-gray-700 bg-cover h-96 flex items-center hero-section"
+style="background-image: url('images/hero-site-work.jpeg');">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center bg-primary bg-opacity-80 p-6 rounded-xl shadow-2xl">
+<h2 class="text-4xl sm:text-5xl font-bold text-white mb-4">Delivering Diverse Engineering Services Since 2001</h2>
+<p class="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">Adding value to Real Estate and Industrial Investments in Civil, Building, and Telecomms sectors.</p>
+<!-- Accent Button -->
+<a href="#contact" class="bg-accent text-primary font-bold py-3 px-8 rounded-lg shadow-xl hover:opacity-90 transition duration-300 transform hover:scale-105 inline-block">Start Your Project Today</a>
+</div>
+</section>
+
+<!-- Services Section - FIXED: Using Emojis instead of broken placeholders -->
+
+<section id="services" class="py-16 bg-background-light">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-4xl font-bold text-center mb-4 text-primary">Our Core Competencies</h2>
+<p class="text-xl text-center text-gray-700 opacity-80 mb-12">Building, Civil Engineering, and Specialized Industrial Solutions.</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Service 1: Civil Engineering -->
+        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 transform hover:-translate-y-1 border-b-4 border-accent flex items-start space-x-4">
+            <span class="service-icon">🏗️</span>
+            <div>
+                <h3 class="text-2xl font-semibold mb-2 text-primary">Building & Civil Engineering</h3>
+                <p class="text-gray-600 opacity-90 text-sm">Construction and renovation of private homes, housing estates, industrial blocks, roads, and civil structures.</p>
+            </div>
+        </div>
+        <!-- Service 2: Industrial Bases -->
+        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 transform hover:-translate-y-1 border-b-4 border-accent flex items-start space-x-4">
+            <span class="service-icon">🏭</span>
+            <div>
+                <h3 class="text-2xl font-semibold mb-2 text-primary">Industrial Base Foundations</h3>
+                <p class="text-gray-600 opacity-90 text-sm">Specialized base foundations for industrial storage tanks in the Oil & Gas, Manufacturing, and Brewery sectors.</p>
+            </div>
+        </div>
+        <!-- Service 3: Telecomms -->
+        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 transform hover:-translate-y-1 border-b-4 border-accent flex items-start space-x-4">
+            <span class="service-icon">📡</span>
+            <div>
+                <h3 class="text-2xl font-semibold mb-2 text-primary">Telecoms Infrastructure</h3>
+                <p class="text-gray-600 opacity-90 text-sm">Expertise in Telecoms, Cell Sites, and Mast Locations construction and infrastructure development.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+</section>
+
+<!-- Projects Section - Image Paths are set to local files -->
+
+<section id="projects" class="py-16 bg-white">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-4xl font-bold text-center mb-4 text-primary">Showcasing Our Expertise</h2>
+<p class="text-xl text-center text-gray-700 opacity-80 mb-12">See our executed and ongoing projects across Nigeria.</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Project 1: Major Structural Retaining Walls -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-retaining-wall.jpeg" alt="Major Structural Retaining Walls" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Major Structural Retaining Walls</h3>
+                <p class="text-gray-600 opacity-80">Construction of heavy concrete retaining walls and bridge abutments for major civil projects.</p>
+            </div>
+        </div>
+        
+        <!-- Project 2: Precision Foundation Formwork -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-formwork-prep.jpeg" alt="Ground Beam Formwork" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Precision Foundation Formwork</h3>
+                <p class="text-gray-600 opacity-80">Setting up accurate timber formwork and rebar placement for ground beams and strip foundations.</p>
+            </div>
+        </div>
+        
+        <!-- Project 3: Finished Residential Building -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-apartment-block.jpeg" alt="Completed Apartment Block" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Residential & Commercial Blocks</h3>
+                <p class="text-gray-600 opacity-80">Completed multi-story private residential buildings featuring quality masonry and finishing.</p>
+            </div>
+        </div>
+        
+        <!-- Project 4: Foundation Slab Finishing -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-slab-finishing.jpeg" alt="Foundation Slab Finishing" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Foundation Slabs & Finishing</h3>
+                <p class="text-gray-600 opacity-80">Skilled team laying and finishing concrete foundation slabs for major projects.</p>
+            </div>
+        </div>
+        
+        <!-- Project 5: Team Huddle and Ground Preparation -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-team-huddle.jpeg" alt="Team Briefing & Grading" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Team Huddle and Ground Preparation</h3>
+                <p class="text-gray-600 opacity-80">Onsite safety and work plan briefing with heavy grading equipment in the background.</p>
+            </div>
+        </div>
+        
+        <!-- Project 6: Industrial Floor Preparation -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-industrial-ground.jpeg" alt="Industrial Warehouse Groundwork" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Industrial Floor Preparation</h3>
+                <p class="text-gray-600 opacity-80">Ground preparation and large-area floor works in front of an industrial facility/warehouse.</p>
+            </div>
+        </div>
+
+        <!-- Project 7: Heavy Equipment Fleet -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-heavy-equipment.jpg" alt="Heavy Equipment Fleet" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Own Heavy Equipment & Logistics</h3>
+                <p class="text-gray-600 opacity-80">A selection of our owned and maintained heavy equipment, ready for deployment on civil works.</p>
+            </div>
+        </div>
+
+        <!-- Project 8: Quarry Operations & Aggregate Sourcing -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <img src="images/project-aggregate.jpeg" alt="Quarry Operations & Aggregate Sourcing" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Aggregate Sourcing & Crushing</h3>
+                <p class="text-gray-600 opacity-80">Control over material supply chain, shown by operation near large aggregate crushing equipment.</p>
+            </div>
+        </div>
+        
+        <!-- Project 9: Supervisory Quality Control -->
+        <div class="bg-background-light rounded-xl shadow-xl overflow-hidden">
+            <!-- This image uses the generic name for the final QC shot -->
+            <img src="images/project-qc.jpeg" alt="Supervisory Quality Control" class="w-full h-48 object-cover transition duration-500 hover:scale-105">
+            <div class="p-5">
+                <h3 class="text-xl font-semibold text-primary mb-2">Supervisory Quality Control</h3>
+                <p class="text-gray-600 opacity-80">Direct project management and supervision during active concrete pouring and finishing phases.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+</section>
+
+<!-- About Us Section -->
+
+<section id="about" class="py-16 bg-background-light">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-4xl font-bold text-center mb-10 text-primary">Our Leadership and Commitment to Quality</h2>
+
+    <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-2xl border-l-4 border-accent mb-12">
+        <p class="text-gray-700 text-lg mb-4 font-semibold text-primary">
+            BASE 4 INVESTMENT CONSTRUCTION SERVICES LTD adheres strictly to international quality assurance standards (ISO 9001) and proven in-house practices to ensure all projects meet or surpass client expectations.
+        </p>
+        <p class="text-gray-700 text-lg">
+            We maintain close community relations, ensuring social and environmental impacts are minimized while maximizing local resource utilization.
+        </p>
+    </div>
+    
+    <!-- Management Team Section - Image Gallery (Fixed to local paths) -->
+    <div class="max-w-6xl mx-auto mb-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="images/project-team-huddle.jpeg" alt="Team Group Shot" class="w-full h-32 md:h-48 object-cover rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+        <img src="images/project-qc.jpeg" alt="Executive Inspection" class="w-full h-32 md:h-48 object-cover rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+        <img src="images/project-formwork-prep.jpeg" alt="Quality Control Check" class="w-full h-32 md:h-48 object-cover rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+        <img src="images/project-heavy-equipment.jpg" alt="Heavy Machinery" class="w-full h-32 md:h-48 object-cover rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+        
+        <!-- Team Member 1: Chairman -->
+        <div class="text-center p-4 bg-white rounded-xl shadow-lg border-t-4 border-accent">
+            <p class="text-4xl mb-2 text-primary">👤</p>
+            <h3 class="text-xl font-bold text-primary">Engr. Saliu Alao Lawal (FNSE)</h3>
+            <p class="text-accent font-semibold">Chairman</p>
+            <p class="text-sm text-gray-600 mt-2 opacity-90">37+ years in Civil Engineering, COREN Registered Engineer.</p>
+        </div>
+
+        <!-- Team Member 2: MD/CEO -->
+        <div class="text-center p-4 bg-white rounded-xl shadow-lg border-t-4 border-accent">
+            <p class="text-4xl mb-2 text-primary">👷</p>
+            <h3 class="text-xl font-bold text-primary">Mr. Adeshina Oluwaji</h3>
+            <p class="text-accent font-semibold">Managing Director/CEO</p>
+            <p class="text-sm text-gray-600 mt-2 opacity-90">Chief Promoter, expertise in Civil Engineering services since 1993.</p>
+        </div>
+
+        <!-- Team Member 3: General Manager -->
+        <div class="text-center p-4 bg-white rounded-xl shadow-lg border-t-4 border-accent">
+            <p class="text-4xl mb-2 text-primary">🧠</p>
+            <h3 class="text-xl font-bold text-primary">Mr. Adebayo Olanrewaju</h3>
+            <p class="text-accent font-semibold">General Manager</p>
+            <p class="text-sm text-gray-600 mt-2 opacity-90">COREN Registered Civil Engineer, expertise in structural design and project management.</p>
+        </div>
+        
+        <!-- Team Member 4: Head Operations -->
+        <div class="text-center p-4 bg-white rounded-xl shadow-lg border-t-4 border-accent">
+            <p class="text-4xl mb-2 text-primary">📈</p>
+            <h3 class="text-xl font-bold text-primary">Olaniyi Ogunwole</h3>
+            <p class="text-accent font-semibold">Head Operations & Corporate Affairs</p>
+            <p class="text-sm text-gray-600 mt-2 opacity-90">Saddled with Planning, Purchasing, Marketing, and all core operations.</p>
+        </div>
+    </div>
+</div>
+
+
+</section>
+
+<!-- Contact Section -->
+
+<section id="contact" class="py-16 bg-white">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-4xl font-bold text-center mb-4 text-primary">Request a Project Consultation</h2>
+<p class="text-xl text-center text-gray-700 opacity-80 mb-12">Contact us via the form below or directly using our details.</p>
+
+    <div class="max-w-xl mx-auto bg-background-light p-8 rounded-xl shadow-2xl border-t-8 border-accent">
+        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="mb-4">
+                <label for="name" class="block text-sm font-medium text-primary mb-1">Full Name</label>
+                <input type="text" id="name" name="name" required class="w-full p-3 border border-primary border-opacity-30 rounded-lg focus:ring-accent focus:border-accent transition duration-150">
+            </div>
+            <div class="mb-4">
+                <label for="email" class="block text-sm font-medium text-primary mb-1">Email Address</label>
+                <input type="email" id="email" name="email" required class="w-full p-3 border border-primary border-opacity-30 rounded-lg focus:ring-accent focus:border-accent transition duration-150">
+            </div>
+            <div class="mb-4">
+                <label for="phone" class="block text-sm font-medium text-primary mb-1">Phone Number</label>
+                <input type="tel" id="phone" name="phone" value="08023211018, 08033466469" class="w-full p-3 border border-primary border-opacity-30 rounded-lg focus:ring-accent focus:border-accent transition duration-150">
+            </div>
+            <div class="mb-6">
+                <label for="message" class="block text-sm font-medium text-primary mb-1">Project Details / Message</label>
+                <textarea id="message" name="message" rows="4" required class="w-full p-3 border border-primary border-opacity-30 rounded-lg focus:ring-accent focus:border-accent transition duration-150"></textarea>
+            </div>
+
+            <!-- Primary Button -->
+            <button type="submit" class="w-full bg-accent text-primary font-bold py-3 px-4 rounded-lg shadow-lg hover:opacity-90 transition duration-300 transform hover:scale-[1.01]">Send Inquiry</button>
+        </form>
+
+        <!-- Status Message Box (Replaces alert()) -->
+        <div id="statusMessage" class="mt-6 p-4 rounded-lg hidden" role="alert"></div>
+        
+        <div class="mt-8 text-center text-sm">
+            <p class="font-bold text-primary mb-2">Direct Contact Details:</p>
+            <p class="text-gray-700">
+                <span class="font-semibold">Lagos Office:</span> 10 Ayinde Ibironke Street, Alake Bus Stop, Ikotun, Lagos, Nigeria.
+            </p>
+            <p class="text-gray-700">
+                <span class="font-semibold">Email:</span> <a href="mailto:Base4ceo@gmail.com" class="text-primary hover:text-accent">Base4ceo@gmail.com</a>
+            </p>
+            <p class="text-gray-700">
+                <span class="font-semibold">Phones:</span> 08023211018, 08033466469
+            </p>
+        </div>
+    </div>
+</div>
+
+
+</section>
+
+<!-- Footer -->
+
+<footer class="bg-primary text-white py-8">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<p class="text-lg font-semibold mb-2 text-accent">BASE 4 INVESTMENT CONSTRUCTION SERVICES LTD</p>
+<p class="text-sm text-gray-300">&copy; 2024. All rights reserved. | Built with Excellence.</p>
+<div class="mt-4 space-x-4 text-sm">
+<a href="mailto:Base4ceo@gmail.com" class="hover:text-accent transition duration-300">Email: Base4ceo@gmail.com</a>
+<span class="text-gray-500">|</span>
+<a href="tel:08033466469" class="hover:text-accent transition duration-300">Phone: 08033466469</a>
+</div>
+</div>
+</footer>
+
+<script>
+// --- Mobile Menu Toggle Logic ---
+document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+const menu = document.getElementById('mobile-menu');
+menu.classList.toggle('hidden');
+});
+
+// --- Contact Form Submission Logic (Simulated) ---
+function handleFormSubmit(event) {
+    event.preventDefault(); // Stop the default form submission
+
+    const form = event.target;
+    const statusBox = document.getElementById(&#39;statusMessage&#39;);
+    
+    // Clear previous messages and show loading indicator
+    statusBox.innerHTML = &#39;&lt;span class=&quot;text-primary font-semibold&quot;&gt;Sending Inquiry...&lt;/span&gt;&#39;;
+    statusBox.classList.remove(&#39;hidden&#39;, &#39;bg-red-100&#39;, &#39;bg-green-100&#39;, &#39;border-red-500&#39;, &#39;border-green-500&#39;);
+    statusBox.classList.add(&#39;bg-background-light&#39;, &#39;border&#39;, &#39;border-accent&#39;); // Use accent for border
+    statusBox.classList.remove(&#39;hidden&#39;);
+
+    // Simulate API call delay
+    setTimeout(() =&gt; {
+        // Success simulation
+        statusBox.innerHTML = &#39;&lt;span class=&quot;text-primary font-semibold&quot;&gt;🎉 Success!&lt;/span&gt; Thank you for contacting BASE 4. We will review your project and get back to you promptly.&#39;;
+        statusBox.classList.remove(&#39;bg-background-light&#39;, &#39;border-accent&#39;);
+        statusBox.classList.add(&#39;bg-accent&#39;, &#39;border&#39;, &#39;border-primary&#39;, &#39;bg-opacity-30&#39;); 
+        form.reset(); // Clear the form fields
+    }, 1500);
+}
+
+
+</script>
+
+</body>
+</html>
